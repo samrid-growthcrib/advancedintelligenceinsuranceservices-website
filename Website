@@ -1,0 +1,578 @@
+Understood — here’s the **final, end-to-end website requirements pack** for **Advanced Intelligence Insurance Services** (no phases, no timeline, ready to paste into Codex). Everything business-specific is sourced from the owner questionnaire.
+
+---
+
+# Advanced Intelligence Insurance Services — Full Website Requirements (Final)
+
+## 1) Brand + positioning (what the site must communicate fast)
+
+### Primary belief within 30 seconds
+
+* “We’re **dedicated to trucking and transportation**.”
+* “Buying trucking insurance here is **easy**.”
+
+### Differentiator (plain language)
+
+* “We specialize in trucking and transportation while others just dabble in it.”
+
+### Business facts (must be consistent across site)
+
+* Public display name: **Advanced Intelligence Insurance Services** 
+* Primary phone: **714-463-6523** 
+* Address: **1290 W Lambert Rd A3, Brea, CA 92821** 
+* Service state: **California**; priority counties: **Los Angeles, Orange County**
+* Website primary goal: **quote online**
+* Follow-up standard: **first response 5–15 minutes**
+
+---
+
+## 2) Visual direction (AdunaCapital-style)
+
+Reference: dark, premium, high-contrast sections, large typography, strong CTA rhythm (not a clone). ([adunacapital.com][1])
+
+### Color system (recommended “Aduna-style” palette)
+
+Use tokens (not hard-coded everywhere):
+
+* `--bg-0` #0B0F1A (main background)
+* `--bg-1` #111827 (cards/sections)
+* `--text-0` #F8FAFC (primary text)
+* `--text-1` #A7B0C0 (muted text)
+* `--accent-0` #1D4ED8 (primary CTA)
+* `--accent-1` #1E40AF (hover)
+* `--border` rgba(167,176,192,0.18)
+
+### Typography
+
+* Headings: modern sans, bold, tight tracking
+* Body: clean sans, readable line-height
+* Keep paragraphs short; prefer bullets + cards.
+
+### Imagery rules
+
+* Homepage hero must show a **huge big rig truck** and instantly signal trucking niche.
+* Avoid generic “smiling agent handshake” stock as hero.
+
+---
+
+## 3) Full site architecture (final sitemap + routes)
+
+### Core pages
+
+1. `/` Home
+2. `/request-a-quote` Request a Quote (stores submissions + CSV export)
+3. `/contact` Contact
+4. `/about` About
+5. `/faq` FAQ
+6. `/insights` Insights (blog index)
+7. `/insights/[slug]` Blog post template
+8. `/privacy-policy` Privacy Policy
+9. `/terms` Terms
+
+### Trucking & Transportation
+
+10. `/trucking-transportation` Trucking & Transportation (main niche)
+11. `/trucking-transportation/commercial-auto` Primary Liability / Commercial Auto
+12. `/trucking-transportation/motor-truck-cargo` Motor Truck Cargo
+13. `/trucking-transportation/physical-damage` Physical Damage
+14. `/trucking-transportation/umbrella-excess` Umbrella / Excess 
+
+### Comme
+
+15. `/commercial-insurance` Overview
+16. `/commercial-insurance/general-liability` General Liability 
+17. `/comm:contentReference[oaicite:17]{index=17}ers-comp` Workers’ Comp 
+18. `/comm:contentReference[oaicite:19]{index=19}ercial-auto` Commercial Auto 
+19. `/comm:contentReference[oaicite:21]{index=21}o` Cargo 
+20. `/comm:contentReference[oaicite:23]{index=23}nd-marine` Inland Marine 
+21. `/comm:contentReference[oaicite:25]{index=25}ercial-property` Commercial Property 
+22. `/comm BOP / Package 
+23. `/comm:contentReference[oaicite:29]{index=29}ella-excess` Umbrella / Excess 
+24. `/comm:contentReference[oaicite:31]{index=31}` EPLI 
+25. `/comm:contentReference[oaicite:33]{index=33}r-liability` Cyber Liability 
+
+### Perso6. `/personal-insurance` Overview (min limits start 30/60/15)
+
+27. `/personal-insurance/auto` Auto 
+28. `/persHome 
+29. `/pers:contentReference[oaicite:40]{index=40}la` Umbrella 
+30. `/pers:contentReference[oaicite:42]{index=42}y` Jewelry 
+31. `/persSpecialty (RV, Classic Cars, Boats, Jet Skis/Watercraft) 
+
+### Life, `/life-insurance` Life overview (all products)
+
+33. `/life-insurance/term` Term
+
+34. `/life-insurance/permanent` Whole / Permanent
+
+35. `/life-insurance/final-expense` Final Expense 
+
+36. `/hea overview (Individual + Short-term) 
+
+37. `/heal:contentReference[oaicite:51]{index=51}al` Individual Health
+
+38. `/health-insurance/short-term` Short-term 
+
+39. `/empits overview 
+
+40. `/empl:contentReference[oaicite:55]{index=55}ealth` Group Health
+
+41. `/employee-benefits/dental-vision` Dental + Vision
+
+42. `/employee-benefits/group-life` Group Life 
+
+---
+
+## 4header + footer)
+
+### Header (desktop)
+
+* Left: Logo
+* Main nav (top level):
+
+  1. Trucking & Transportation
+  2. Commercial (dropdown)
+  3. Personal (dropdown)
+  4. Life & Health (dropdown)
+  5. Employee Benefits
+  6. Insights
+  7. About
+* Right button (primary): **Request a Quote** → `/request-a-quote`
+* Utility: Click-to-call **714-463-6523** 
+
+### Header menu
+
+* Sticky bottom CTA bar:
+
+  * Call 714-463-6523
+  * Request a Quote
+
+### Footer (all pages)
+
+* Contact block:
+
+  * 1290 W Lambert Rd A3, Brea, CA 92821 
+  * 714-463-
+  * “Servingange County” 
+* Quick linkal, Personal, Life, Health, Benefits, Request Quote, About, Insights, FAQ, Contact
+* Legal: Privacy Policy, Terms
+
+---
+
+## 5) Core templates (use these to generate every page consistently)
+
+### Template A — “Overview Page” (Commercial / Personal / Life / Health / Benefits)
+
+Sections:
+
+1. Hero (H1 + 2-line subhead + CTA)
+2. “What this covers” (bullets)
+3. “Who this is for” (2–4 bullets)
+4. “Common reasons people reach out” (trigger bullets)
+5. CTA band: Request a Quote + Call
+
+### Template B — “Service Detail Page” (GL, WC, Cargo, etc.)
+
+Sections:
+
+1. Hero + CTA
+2. “What it is” (plain explanation)
+3. “What usually affects pricing” (bullets)
+4. “What we’ll ask for” (short checklist)
+5. FAQ accordion (3–5 items)
+6. CTA band
+
+### Template C — Trucking Niche Page (special rules)
+
+Must include:
+
+* Appetite box: owner-operators + fleets, any size, local/regional, CA garaging, all cargo; avoid hazmat
+* Pre-filter box: no loss runs / multiple accidents / DOT mismatch
+
+### Template D — Quote Form Page
+
+* Multi-select coverage + contact details (required: name/email/mobile)
+* Stores data + admin CSV export (spec below)
+
+---
+
+## 6) Page-by-page copy + structure (final)
+
+### 6.1 Home `/`
+
+**Hero**
+
+* H1: **Trucking & Transportation Insurance in California**
+* Subhead: **Owner-operators and fleets. Clear quoting. First response in 5–15 minutes.**
+* CTAs: Request a Quote (primary) + Call 714-463-6523 (secondary) 
+* Visual: 
+
+**Section: What we handle**
+
+* Trucking & Transportation (main)
+* Commercial insurance (contractors/trades + professional services) 
+* Personalyee benefits (for families + businesses) 
+
+**Sectiont (use real triggers)**
+
+* Renewal coming up
+* Rate increase / non-renewal notice
+* New vehicles / new drivers
+* Claim exposed a gap
+* Compliance requirement (DOT/contract)
+
+**Section: What makes this agency different**
+
+* “Trucking is our focus.”
+* “We set expectations early so you don’t lose days on a dead-end quote.”
+
+**CTA band**
+
+* “Request a Quote” + “Call 714-463-6523”
+
+---
+
+### 6.2 Request a Quote `/request-a-quote` (simple form + CSV)
+
+**Page intro**
+
+* Title: **Request a Quote**
+* Subtext: “Choose what you need and share your contact details. We’ll follow up shortly.”
+
+**Fields**
+
+* Coverage (multi-select checkboxes):
+
+  * Trucking & Transportation
+  * Commercial Auto / Fleets
+  * Motor Truck Cargo / Cargo
+  * Inland Marine
+  * General Liability
+  * Workers’ Comp
+  * Commercial Property
+  * BOP / Package
+  * Umbrella / Excess
+  * EPLI
+  * Cyber Liability
+  * Personal Auto / Home / Umbrella
+  * Life Insurance
+  * Health Insurance
+  * Employee Benefits 
+* Contact Name (required)
+
+  * Email (required)
+  * Mobile (required)
+* Optional:
+
+  * Business Name
+  * City
+  * Notes
+
+**Success message**
+
+* “Submitted. We’ll reach out shortly.”
+  **Failure message**
+* “Something didn’t go through. Please try again or call 714-463-6523.” 
+
+---
+
+### ortation `/trucking-transportation`
+
+**Hero**
+
+* H1: **Trucking insurance written for how you operate**
+* Subhead: “Owner-operators and fleets across California.”
+
+**Appetite card (must show)**
+
+* Target: owner-operators + fleets (any size)
+* Radius: local / regional
+* Garaging: California
+* Cargo preferred: all cargo
+* Avoid: hazardous materials
+
+**Pre-filter card (must show)**
+
+* Some quotes stall when:
+
+  * No loss runs
+  * Multiple accidents
+  * DOT info doesn’t match current records
+
+**Coverage links**
+
+* Primary Liability / Commercial Auto
+* Motor Truck Cargo
+* Physical Damage
+* Umbrella / Excess 
+
+**CTA ban + Call
+
+---
+
+### 6.4 Commercial Insurance Overview `/commercial-insurance`
+
+**Hero**
+
+* H1: **Commercial insurance that fits real operations**
+* Subhead: “Trucking companies, contractors/trades, and professional services.”
+
+**Pain points section (match questionnaire)**
+
+* Slow quoting / no updates
+* COIs take too long
+* Can’t get placed due to risk profile
+
+**Service grid**
+GL, WC, Commercial Auto, Cargo, Inland, Property, BOP, Umbrella, EPLI, Cyber 
+
+---
+
+### il pages (use Template B)
+
+Use this exact format for each page; below is the **ready copy** per page.
+
+#### General Liability `/commercial-insurance/general-liability`
+
+* H1: **General Liability that matches your contracts**
+* “What it is”: protects against third-party injury/property damage claims.
+* Pricing factors: industry, payroll/revenue, claims history, contract requirements.
+* What we ask for: business type, years in business, ops summary, prior GL.
+* CTA: Request a Quote
+
+#### Workers’ Comp `/commercial-insurance/workers-comp`
+
+* H1: **Workers’ Comp priced right — clean at audit**
+* Pricing factors: class codes, payroll, prior losses, safety practices.
+* What we ask for: payroll estimate, class codes, prior policy, loss runs (if available).
+
+#### Commercial Auto `/commercial-insurance/commercial-auto`
+
+* H1: **Commercial Auto for work vehicles and fleets**
+* Pricing factors: drivers, vehicles, radius, loss history.
+* What we ask for: vehicle schedule, driver list, prior loss history.
+
+#### Cargo `/commercial-insurance/cargo`
+
+* H1: **Cargo coverage that fits what you haul**
+* Pricing factors: commodity type, limits, radius, claims history.
+* What we ask for: commodities, max load value, routes, prior cargo.
+
+#### Inland Marine `/commercial-insurance/inland-marine`
+
+* H1: **Tools, equipment, and property that moves**
+* Pricing factors: equipment list, values, jobsite exposure.
+* What we ask for: schedule of equipment + values.
+
+#### Commercial Property `/commercial-insurance/commercial-property`
+
+* H1: **Property coverage for buildings and business personal property**
+* What we ask for: address, construction type, occupancy, protection class (if known).
+
+#### BOP `/commercial-insurance/bop`
+
+* H1: **BOP packages for small businesses**
+* Notes: bundles property + liability when it fits.
+
+#### Umbrella / Excess `/commercial-insurance/umbrella-excess`
+
+* H1: **Extra limits when contracts or exposure demand it**
+* What we ask for: underlying policies + limits.
+
+#### EPLI `/commercial-insurance/epli`
+
+* H1: **Employment practices coverage for people-related claims**
+* What we ask for: employee count, HR practices, prior claims.
+
+#### Cyber Liability `/commercial-insurance/cyber-liability`
+
+* H1: **Cyber coverage for modern business risk**
+* What we ask for: data type handled, security controls, past incidents.
+
+*(Each page ends with CTA band + “Common reasons people call” using triggers from the questionnaire.)*
+
+---
+
+### 6.15 Personal Insurance Overview `/personal-insurance`
+
+**Hero**
+
+* H1: **Personal insurance for families who want fewer surprises at renewal**
+* Subhead: “Auto, home, umbrella, specialty items and ‘toys’.”
+* Note line (small): “Limits start at minimum 30/60/15.” 
+
+**B2C audth home + auto + umbrella
+
+* High-value vehicles / specialty toys
+
+**B2C pain points**
+
+* Price jumps at renewal
+* Shopping price
+* “Everyone keeps rejecting my policy”
+
+Subpages: Auto, Home, Umbrella, Jewelry, Toys 
+
+---
+
+### rance` + subpages
+
+* Overview H1: **Life insurance with options that match the goal**
+* Products: Term, Whole/Permanent, Final Expense (offer all) 
+
+### 6.17 ance` + subpages
+
+* Overview H1: **Health plans for individual and short-term needs**
+* Products: Individual Health, Short-term 
+
+### 6.18 mployee-benefits` + subpages
+
+* Overview H1: **Employee benefits that help teams stay covered**
+* Products: Group Health, Dental, Vision, Group Life 
+
+---
+
+### *Hero**
+
+* H1: **Insurance focused on trucking — backed by broad coverage options**
+* Subhead: “Based in Brea, serving California with priority in LA + Orange County.”
+
+**Credibility blocks**
+
+* “Trucking focus” statement
+* “What to expect”:
+
+  * Clear next steps
+  * Quick follow-up standard (5–15 mins)
+
+---
+
+### 6.20 FAQ `/faq`
+
+Include these FAQs (plain answers, no fluff):
+
+1. “How fast do you respond to quote requests?” → 5–15 mins
+2. “What do you need to quote trucking?” → operations basics + DOT, plus loss runs when available
+3. “What risks are hard to place?” → set expectations (no loss runs, multiple accidents, DOT mismatch)
+4. “Do you handle hazmat?” → generally avoided / case-by-case review
+5. “Do you only do trucking?” → trucking-first, but also commercial + personal + life/health/benefits 
+6. “I’m un broker—can I switch anytime?” (general guidance; avoid legal advice)
+
+---
+
+### 6.21 Contact `/contact`
+
+* Call CTA: 714-463-6523 
+* Address ambert Rd A3, Brea, CA 92821 
+* Contact email, mobile, message (optional)
+* Optional microcopy: “Fastest way: Request a Quote.”
+
+---
+
+### 6.22 Insights `/insights`
+
+Blog index structure:
+
+* Hero: “Insights for trucking and business coverage decisions”
+* Category filters: Trucking, Commercial, Personal, Life/Health, Benefits
+* Post card fields: title, excerpt, date, category, read time
+
+**Starter post titles (SEO + practical)**
+
+* “What DOT compliance changes mean for insurance pricing”
+* “Motor Truck Cargo: what it covers (and what it doesn’t)”
+* “Renewal checklist for owner-operators”
+* “Why policies get non-renewed: the top avoidable reasons”
+
+---
+
+## 7) Quote form storage + CSV export (simple, no CRM)
+
+### Functional requirement
+
+* Every submission is saved server-side.
+* Admin can view submissions and download CSV.
+
+### Data model (minimum)
+
+```json
+{
+  "id": "uuid",
+  "submitted_at": "ISO-8601",
+  "coverages": ["string"],
+  "full_name": "string",
+  "email": "string",
+  "mobile": "string",
+  "business_name": "string|null",
+  "city": "string|null",
+  "notes": "string|null",
+  "source_url": "string",
+  "user_agent": "string",
+  "ip": "string|null"
+}
+```
+
+### Admin endpoints (protected)
+
+* `GET /admin/leads` → table view (latest first), filters (date range, coverage, search)
+* `GET /admin/leads.csv` → downloads CSV (supports same filters via query params)
+
+### Admin auth (simple)
+
+* HTTP Basic Auth using environment variables:
+
+  * `ADMIN_USER`
+  * `ADMIN_PASS`
+
+### Anti-spam (lightweight)
+
+* Honeypot field + server rate limit
+* Add CAPTCHA only if spam appears.
+
+---
+
+## 8) SEO + local (minimum viable, must be included)
+
+* Unique page titles + meta descriptions on every route
+* NAP consistency everywhere:
+
+  * Advanced Intelligence Insurance Services
+  * 1290 W Lambert Rd A3, Brea, CA 92821
+  * 714-463-6523 
+* Schema: LocalBusiness` with address + phone
+* Sitemap.xml + robots.txt
+* OpenGraph tags for sharing
+
+---
+
+## 9) Analytics (basic, not fancy)
+
+Track these events:
+
+* `click_call`
+* `click_request_quote`
+* `quote_form_submit`
+* `contact_form_submit`
+
+---
+
+## 10) Delivery checklist (end-to-end “project plan” without dates)
+
+**You can paste this directly into Codex as the worklist:**
+
+1. Create routes per sitemap (40+ pages).
+2. Implement global layout (header/footer) + mobile sticky CTA.
+3. Implement 4 templates (Overview, Service, Trucking Niche, Quote Form).
+4. Fill page content using the copy blocks above.
+5. Implement quote form storage + admin view + CSV export.
+6. Implement contact page + contact form.
+7. Implement Insights index + post template.
+8. Add SEO metadata + schema + sitemap/robots.
+9. Add analytics events.
+10. QA: mobile nav, form validation, CSV export, broken links, page speed.
+
+---
+
+If you tell me what stack Codex is generating for this (Next.js / Laravel / WordPress / Framer), I’ll rewrite **Section 7 (form + CSV admin)** into that stack’s exact implementation expectations (routes, storage, auth) — still “simple,” still end-to-end.
+
+[1]: https://www.adunacapital.com/ "Aduna Capital | The Advisor of the Future for Investors & Businesses"
